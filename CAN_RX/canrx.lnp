@@ -1,0 +1,4 @@
+--cpu ARM7TDMI "startup.o" "main_rx.o" --strict --scatter "canrx.sct" 
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\canrx.map" -o "canrx.axf"
